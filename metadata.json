@@ -1,0 +1,5 @@
+{
+  "name": "MiniPay Starter Kit",
+  "description": "A MiniPay-compatible React application scaffold with Celo network integration, cUSD balance checking, and auto-wallet detection.",
+  "requestFramePermissions": []
+}
